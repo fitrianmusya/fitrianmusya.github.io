@@ -4,23 +4,14 @@ title: Research
 permalink: /Research/
 ---
 
-<!-- TODO: Replace this section with your own research -->
+My research focuses on 3D computer graphics: how a 3D scene is turned into pixels in real time.
 
-My research interests include:
+## Research Interests
 
-<!-- TODO: List your research interests -->
-- Research Interest 1
-- Research Interest 2
-- Research Interest 3
-
-## Publications
-
-<!-- TODO: Add your publications -->
-
-- YOUR_PAPER_TITLE (YEAR). *YOUR_JOURNAL_OR_CONFERENCE*.
+- Real-time 3D rendering with OpenGL
+- Building a small graphics engine from scratch in C++
+- 3D Graphics Focused on Aerospace :)
 
 ## Projects
 
-<!-- TODO: Describe your ongoing or past projects -->
-
-- **Project Name** — Brief description of what this project is about.
+- **Craft** — A C++ 3D sandbox built with OpenGL. GNU GPL v3 License
