@@ -1,4 +1,24 @@
 projects:
+  - id: "perhutani-datasearch"
+    name: "Perhutani Datasearch"
+    description: "DataSearch project was to create an internal tool for Perhutani, aimed at improving the efficiency of data retrieval and field access for employees. The tool allows staff to search, filter, and access important forestry data (such as tree types, locations, and cities) through a simple and responsive web interface."
+    image: "/projects/caridata.jpeg"
+    tags: ["Next.js", "TypeScript", "AI", "Google Spreadsheet API", "Tailwind", "Perhutani"]
+    isPrivate: true
+
+  - id: "perhutani-ecommerce"
+    name: "Perhutani Ecommerce"
+    description: "A responsive e-commerce platform built for KPH Jatirogo (Perhutani) to showcase and manage forest-based products like buildings and processed goods. Features include Google login, real-time product availability, category-based browsing, and an admin panel for product uploads."
+    image: "/projects/ecommerce.jpeg"
+    tags: ["Next.js", "Tailwind", "Firebase", "Typescript", "Perhutani"]
+    isPrivate: true
+
+  - id: "opsetku"
+    name: "Opsetku"
+    description: "An internal Android application built at Perhutani to manage rental payment data for company-owned houses. It lets the team track which tenants have paid and which payments are still outstanding, and print physical payment records when needed."
+    tags: ["Jetpack Compose", "Android Studio", "Perhutani"]
+    isPrivate: true
+
   - id: "foreci"
     name: "foreci"
     description: "A continuous integration tool designed for easy integration with docker build systems"
@@ -83,20 +103,6 @@ projects:
     description: "A lightweight, modular, and high-performance chatbot REST API framework written in Rust. Designed for simplicity, flexibility, and speed — making it easy to integrate AI model APIs like Google Gemini and OpenAI."
     tags: ["Rust", "REST API", "AI", "Gemini", "OpenAI"]
     github: "https://github.com/ellenoireQ/ey-ai"
-
-  - id: "perhutani-datasearch"
-    name: "Perhutani Datasearch"
-    description: "DataSearch project was to create an internal tool for Perhutani, aimed at improving the efficiency of data retrieval and field access for employees. The tool allows staff to search, filter, and access important forestry data (such as tree types, locations, and cities) through a simple and responsive web interface."
-    image: "/projects/caridata.jpeg"
-    tags: ["Next.js", "TypeScript", "AI", "Google Spreadsheet API", "Tailwind"]
-    isPrivate: true
-
-  - id: "perhutani-ecommerce"
-    name: "Perhutani Ecommerce"
-    description: "A responsive e-commerce platform built for KPH Jatirogo (Perhutani) to showcase and manage forest-based products like buildings and processed goods. Features include Google login, real-time product availability, category-based browsing, and an admin panel for product uploads."
-    image: "/projects/ecommerce.jpeg"
-    tags: ["Next.js", "Tailwind", "Firebase", "Typescript"]
-    isPrivate: true
 
   - id: "simple-todo"
     name: "Simple Todo"
