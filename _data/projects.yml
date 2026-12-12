@@ -24,7 +24,7 @@ projects:
     description: "A continuous integration tool designed for easy integration with docker build systems"
     tags: ["Docker", "CI", "GitHub Actions", "Docker Hub", "GitHub", "Docker Compose", "Rust", "Golang", "Ratatui"]
     image: "/projects/foreci.png"
-    github: "https://github.com/ellenoireQ/foreci"
+    github: "https://github.com/fitrianmusya/foreci"
     isPinned: true
 
   - id: "euphoriae"
@@ -32,7 +32,7 @@ projects:
     description: "Euphoriae is a free & open source music player inspired by the Greek word Euphoria, with C++ for the native DSP processor"
     tags: ["Jetpack Compose", "Kotlin", "Room", "Hilt", "Material Design 3", "C++"]
     image: "/projects/euphoriae.jpeg"
-    github: "https://github.com/ellenoireQ/Euphoriae"
+    github: "https://github.com/fitrianmusya/Euphoriae"
     demo: "https://euphoriae.netlify.app"
     isPinned: true
 
@@ -48,7 +48,7 @@ projects:
     description: "Memory OPT is a Root free memory optimizer app for Android. with Rust for the logic system"
     tags: ["Flutter", "Dart", "Material Design 3", "Shared Preferences", "JNI", "Rust"]
     image: "/projects/memopt.jpg"
-    github: "https://github.com/ellenoireQ/MemoryOPT"
+    github: "https://github.com/fitrianmusya/MemoryOPT"
     isPinned: true
     telegram: "https://t.me/memoryopt"
 
@@ -63,62 +63,62 @@ projects:
     description: "A Rust-based implementation of the Stripe API, designed for high-performance and type-safe interactions with Stripe's services."
     tags: ["Rust", "Stripe", "API", "Type Safety", "Performance"]
     image: "/projects/stripe.png"
-    github: "https://github.com/ellenoireQ/rs-stripe"
+    github: "https://github.com/fitrianmusya/rs-stripe"
 
   - id: "horizons-rs"
     name: "Horizons RS"
     description: "A high-performance Rust library for parsing and interacting with NASA's Horizons API. Enables type-safe access to astronomical and celestial body position data, designed for stellar tracking"
     tags: ["Rust", "Stellar", "Horizon API"]
-    github: "https://github.com/ellenoireQ/horizons-rs"
+    github: "https://github.com/fitrianmusya/horizons-rs"
 
   - id: "crud-rs"
     name: "CRUD RS"
     description: "A compact, high-performance CRUD demo built with Leptos and WebAssembly. Implements efficient Create/Read/Update/Delete operations using Rust compiled to WASM, and includes an interactive Mandelbrot visualization to showcase WASM-powered rendering and computation."
     tags: ["Rust", "CRUD", "WebAssembly", "Leptos", "Full-Stack", "Visualization"]
     image: "/projects/crudrs.png"
-    github: "https://github.com/ellenoireQ/crud-rs"
+    github: "https://github.com/fitrianmusya/crud-rs"
 
   - id: "xafile"
     name: "Xavier File  Manager"
     description: "A fast and simple File Manager built with GTK4. Focused in Linux Distribution with GNOME Specification"
     tags: ["C++", "GUI", "Meson", "Filesystem", "Linux File System", "C", "Cmake", "GTK4", "CSS", "GNOME"]
     image: "/projects/xafile.png"
-    github: "https://github.com/ellenoireQ/xafile"
+    github: "https://github.com/fitrianmusya/xafile"
 
   - id: "fsjsonp"
     name: "fsjson.p"
     description: "A lightweight and fast Command Line Interface (CLI) tool for parsing filesystem information into JSON format. Built with modern C++, this tool allows you to read and export /proc filesystem data in a structured JSON format for easy processing and integration with other tools."
     tags: ["C++", "CLI", "JSON", "Filesystem", "Linux File System", "C", "Cmake", "Makefile"]
     image: "/projects/fsjson.png"
-    github: "https://github.com/ellenoireQ/fsjson.p"
+    github: "https://github.com/fitrianmusya/fsjson.p"
 
   - id: "chatbot-ai"
     name: "Chatbot AI"
     description: "A responsive chatbot web application powered by the free and open-source Ollama API. Built with a type-safe language (TypeScript) and modern technologies including Next.js, Redux, Tailwind CSS, and Shadcn UI."
     tags: ["Next.js", "TypeScript", "Tailwind", "Redux", "Ollama", "OpenRouter", "Shadcn UI"]
-    github: "https://github.com/ellenoireQ/Chatbot.git"
+    github: "https://github.com/fitrianmusya/Chatbot.git"
 
   - id: "ey-ai"
     name: "Ey-AI"
     description: "A lightweight, modular, and high-performance chatbot REST API framework written in Rust. Designed for simplicity, flexibility, and speed — making it easy to integrate AI model APIs like Google Gemini and OpenAI."
     tags: ["Rust", "REST API", "AI", "Gemini", "OpenAI"]
-    github: "https://github.com/ellenoireQ/ey-ai"
+    github: "https://github.com/fitrianmusya/ey-ai"
 
   - id: "simple-todo"
     name: "Simple Todo"
     description: "a simple task management application built using Jetpack Compose, Android's modern toolkit for building UIs declaratively. The app allows users to create, edit, and delete their tasks with an intuitive and responsive interface."
     image: "/projects/simpletodo.jpeg"
     tags: ["Jetpack Compose", "Android", "Hilt", "Room", "Material Design", "Kotlin"]
-    github: "https://github.com/ellenoireQ/Compose-simple-to-do-list"
+    github: "https://github.com/fitrianmusya/Compose-simple-to-do-list"
 
   - id: "cactus-scraper"
     name: "Cactus Scraper"
     description: "A simple and lightweight web scraping application built with Rust, Tauri, and Reqwest/Scraper. Features a beautiful Material Design color scheme UI."
     tags: ["Rust", "Tauri", "Scraper", "Material Design"]
-    github: "https://github.com/ellenoireQ/CactusScrapper"
+    github: "https://github.com/fitrianmusya/CactusScrapper"
 
   - id: "todo-rust"
     name: "To-Do Rust"
     description: "A simple To-Do List application built with Rust. Created to practice Rust fundamentals while making a lightweight productivity tool."
     tags: ["Rust", "CLI", "comfy_table"]
-    github: "https://github.com/ellenoireQ/TodoRust"
+    github: "https://github.com/fitrianmusya/TodoRust"
