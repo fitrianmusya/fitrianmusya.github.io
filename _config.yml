@@ -30,6 +30,7 @@ minima:
 # Pages shown in the header nav
 header_pages:
   - about.md
+  - blog.md
   - index.md
   - research.md
   - projects.md

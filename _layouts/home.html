@@ -10,7 +10,9 @@ layout: default
   {{ content }}
 
   {% if site.posts.size > 0 %}
+    {% unless page.hide_list_heading %}
     <h2 class="post-list-heading">{{ page.list_title | default: "Blog" }}</h2>
+    {% endunless %}
     <ul class="post-list">
       {% for post in site.posts %}
       <li>
