@@ -11,9 +11,6 @@ url: "https://fitrianmusya.github.io"
 github_username:  fitrianmusya
 linkedin_username: Ahmad Fitrian Al Musyafak
 
-disqus:
-  shortname: YOUR_DISQUS_SHORTNAME
-
 # google_analytics: YOUR_GA_TRACKING_ID
 
 plugins:
