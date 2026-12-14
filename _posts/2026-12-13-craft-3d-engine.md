@@ -18,3 +18,5 @@ Since I was a child, I have had a dream. Whenever I saw an airplane, I always wo
 Yes, I know. Every aspect of aviation is deeply connected to mathematics and physics. From the principles of flight to aircraft design, everything relies on these two fundamental sciences.
 
 And that is where my real challenge begins.
+
+**_This Article still Work In Progress..._**
