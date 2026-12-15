@@ -8,10 +8,11 @@ coverImage: /assets/perhutani/peoples.jpg
 
 After completing my internship, I was given the opportunity to continue working at Perhutani as a full-time employee.
 
-What started as an internship became the beginning of a longer professional journey, where I would take on new responsibilities, work with different departments, and explore how technology could be used to solve problems in my day-to-day work.
-And that's where the next chapter begins.
+What started as an internship became the beginning of a longer professional journey. I began taking on new responsibilities, working with different departments, and exploring how technology could be used to solve problems in my day-to-day work. And that's where the next chapter begins.
 
-I started in the Sarana & Prasarana, IT & Opset department at `June 2025`, where I worked as an IT Support. This was my first experience handling IT-related responsibilities in a professional environment. During my time there, i also building applications to support my department
+I started working in the **Sarana & Prasarana, IT & Opset Department** in June 2025 as an IT Support Specialist. This was my first experience handling IT-related responsibilities in a professional environment. During my time there, I also developed applications to support my department's operations.
+
+After spending some time in the Sarpra, IT & Opset Department, I transitioned to another department. In January 2026, I joined the **Production Department**, where I gained new experience working with production workflows. Working in this department requires attention to detail, accuracy, and careful handling of production data.
 
 ## Projects
 You can see all my projects on the [Projects page]({{ '/projects/' | relative_url }}).
