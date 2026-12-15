@@ -19,6 +19,13 @@ projects:
     tags: ["Jetpack Compose", "Android Studio", "Perhutani"]
     isPrivate: true
 
+  - id: "piht-barcode-scanner"
+    name: "PIHT Barcode Scanner"
+    description: "An internal mobile app for field workers at Perhutani. It scans the barcode attached to a physical wood lot, retrieves the matching record, and lets the worker compare the physical wood with the digital data, turning a manual lookup into a quick scan-and-verify workflow."
+    image: "/assets/perhutani/pia-piht-barcode-scanner.png"
+    tags: ["Flutter", "Barcode", "Mobile", "Perhutani"]
+    isPrivate: true
+
   - id: "foreci"
     name: "foreci"
     description: "A continuous integration tool designed for easy integration with docker build systems"
